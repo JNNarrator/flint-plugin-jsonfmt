@@ -1,0 +1,14 @@
+/Users/jiangnan/Documents/workspace/flint-plugin-jsonfmt/target/release/deps/thiserror-c983473377f89103.d: /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/lib.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/aserror.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/display.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/var.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/private.rs /Users/jiangnan/Documents/workspace/flint-plugin-jsonfmt/target/release/build/thiserror-d94fc63ddcab6814/out/private.rs
+
+/Users/jiangnan/Documents/workspace/flint-plugin-jsonfmt/target/release/deps/libthiserror-c983473377f89103.rlib: /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/lib.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/aserror.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/display.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/var.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/private.rs /Users/jiangnan/Documents/workspace/flint-plugin-jsonfmt/target/release/build/thiserror-d94fc63ddcab6814/out/private.rs
+
+/Users/jiangnan/Documents/workspace/flint-plugin-jsonfmt/target/release/deps/libthiserror-c983473377f89103.rmeta: /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/lib.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/aserror.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/display.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/var.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/private.rs /Users/jiangnan/Documents/workspace/flint-plugin-jsonfmt/target/release/build/thiserror-d94fc63ddcab6814/out/private.rs
+
+/Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/lib.rs:
+/Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/aserror.rs:
+/Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/display.rs:
+/Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/var.rs:
+/Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/thiserror-2.0.21/src/private.rs:
+/Users/jiangnan/Documents/workspace/flint-plugin-jsonfmt/target/release/build/thiserror-d94fc63ddcab6814/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/jiangnan/Documents/workspace/flint-plugin-jsonfmt/target/release/build/thiserror-d94fc63ddcab6814/out

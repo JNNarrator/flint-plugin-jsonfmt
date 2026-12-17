@@ -1,0 +1,14 @@
+/Users/jiangnan/Documents/workspace/flint-plugin-jsonfmt/target/release/deps/serde-9a33154c1cf2bc04.d: /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/lib.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/integer128.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/private/mod.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/private/de.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/private/ser.rs /Users/jiangnan/Documents/workspace/flint-plugin-jsonfmt/target/release/build/serde-496d09a9d0f9c509/out/private.rs
+
+/Users/jiangnan/Documents/workspace/flint-plugin-jsonfmt/target/release/deps/libserde-9a33154c1cf2bc04.rlib: /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/lib.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/integer128.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/private/mod.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/private/de.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/private/ser.rs /Users/jiangnan/Documents/workspace/flint-plugin-jsonfmt/target/release/build/serde-496d09a9d0f9c509/out/private.rs
+
+/Users/jiangnan/Documents/workspace/flint-plugin-jsonfmt/target/release/deps/libserde-9a33154c1cf2bc04.rmeta: /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/lib.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/integer128.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/private/mod.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/private/de.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/private/ser.rs /Users/jiangnan/Documents/workspace/flint-plugin-jsonfmt/target/release/build/serde-496d09a9d0f9c509/out/private.rs
+
+/Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/lib.rs:
+/Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/integer128.rs:
+/Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/private/mod.rs:
+/Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/private/de.rs:
+/Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.230/src/private/ser.rs:
+/Users/jiangnan/Documents/workspace/flint-plugin-jsonfmt/target/release/build/serde-496d09a9d0f9c509/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/jiangnan/Documents/workspace/flint-plugin-jsonfmt/target/release/build/serde-496d09a9d0f9c509/out

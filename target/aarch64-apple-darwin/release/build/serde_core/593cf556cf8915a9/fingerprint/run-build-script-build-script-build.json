@@ -1,0 +1,1 @@
+{"rustc":4106920547260086991,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[16293386221678887059,"build_script_build",false,8031718697378663122]],"local":[{"RerunIfChanged":{"output":"aarch64-apple-darwin/release/build/serde_core/593cf556cf8915a9/run/stdout","paths":["build.rs"]}}],"rustflags":[],"config":0,"compile_kind":0}

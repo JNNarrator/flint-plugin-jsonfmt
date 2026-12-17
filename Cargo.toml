@@ -1,6 +1,6 @@
 [package]
 name = "flint-plugin-jsonfmt"
-version = "0.2.0"
+version = "0.3.0"
 edition = "2024"
 license = "MIT"
 description = "First real Flint plugin: a JSON formatter with a tree view"

@@ -1,0 +1,11 @@
+/Users/jiangnan/Documents/workspace/flint-plugin-jsonfmt/target/release/deps/toml_write-70caa5ee1fcff3bc.d: /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/lib.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/key.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/string.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/value.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/write.rs
+
+/Users/jiangnan/Documents/workspace/flint-plugin-jsonfmt/target/release/deps/libtoml_write-70caa5ee1fcff3bc.rlib: /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/lib.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/key.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/string.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/value.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/write.rs
+
+/Users/jiangnan/Documents/workspace/flint-plugin-jsonfmt/target/release/deps/libtoml_write-70caa5ee1fcff3bc.rmeta: /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/lib.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/key.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/string.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/value.rs /Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/write.rs
+
+/Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/lib.rs:
+/Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/key.rs:
+/Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/string.rs:
+/Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/value.rs:
+/Users/jiangnan/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/toml_write-0.1.2/src/write.rs:

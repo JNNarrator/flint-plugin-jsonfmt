@@ -138,6 +138,10 @@ fn handle_open_window() -> Value {
         "input_label": "JSON",
         "input": "",
         "icon": { "kind": "symbol", "name": "braces" },
+        // The host renders the input as a real editor (line numbers, syntax
+        // highlighting) and keeps it editable while validation notices arrive:
+        // a notice lands in the tree pane, never over the text.
+        "editor": true,
         "view": {
             "Notice": { "level": "Info", "message": "输入 JSON 自动格式化；或 open /路径/file.json 从文件载入" }
         },
