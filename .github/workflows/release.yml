@@ -61,6 +61,14 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ inputs.release_tag || github.ref_name }}
+      # A backfill builds an old tag, which predates the packaging script.
+      # Take the script from the commit this workflow runs on.
+      - uses: actions/checkout@v4
+        if: github.event_name == 'workflow_dispatch'
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout: scripts
+          path: workflow-scripts
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
 
@@ -70,6 +78,10 @@ jobs:
       - name: Stage
         shell: pwsh
         run: |
+          if (Test-Path workflow-scripts/scripts/pack.py) {
+            New-Item -ItemType Directory -Force scripts | Out-Null
+            Copy-Item workflow-scripts/scripts/pack.py scripts/pack.py
+          }
           New-Item -ItemType Directory -Force stage | Out-Null
           Copy-Item plugin.toml stage/
           Copy-Item target/release/flint-plugin-jsonfmt.exe stage/
