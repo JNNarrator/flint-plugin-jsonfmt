@@ -1,0 +1,117 @@
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: >-
+          Existing tag to upload the Windows package to. Backfills a release
+          that was published before this workflow existed.
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  macos:
+    # A manual run only backfills Windows into an existing release.
+    if: github.event_name == 'push'
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Build both architectures
+        run: |
+          cargo build --release --target aarch64-apple-darwin
+          cargo build --release --target x86_64-apple-darwin
+
+      - name: Stage universal binary
+        run: |
+          mkdir -p stage
+          cp plugin.toml stage/
+          lipo -create -output stage/flint-plugin-jsonfmt \
+            target/aarch64-apple-darwin/release/flint-plugin-jsonfmt \
+            target/x86_64-apple-darwin/release/flint-plugin-jsonfmt
+          file stage/flint-plugin-jsonfmt
+
+      - name: Pack
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          python3 scripts/pack.py stage flint-plugin-jsonfmt \
+            "jsonfmt-${VERSION}-macos-universal.flintplugin"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos
+          path: "*.flintplugin"
+
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.release_tag || github.ref_name }}
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Build
+        run: cargo build --release
+
+      - name: Stage
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force stage | Out-Null
+          Copy-Item plugin.toml stage/
+          Copy-Item target/release/flint-plugin-jsonfmt.exe stage/
+
+      - name: Pack
+        shell: bash
+        run: |
+          TAG="${{ inputs.release_tag || github.ref_name }}"
+          VERSION="${TAG#v}"
+          python scripts/pack.py stage flint-plugin-jsonfmt.exe \
+            "jsonfmt-${VERSION}-windows-x86_64.flintplugin"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: "*.flintplugin"
+
+  publish:
+    needs: [macos, windows]
+    if: needs.windows.result == 'success' && (needs.macos.result == 'success' || needs.macos.result == 'skipped')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+
+      - name: Collect
+        run: |
+          mkdir -p release
+          find artifacts -name '*.flintplugin' -exec cp {} release/ \;
+
+      # A backfill adds one asset to a release that already has its sums.
+      - name: Checksum
+        if: github.event_name == 'push'
+        run: |
+          cd release
+          sha256sum * > SHA256SUMS
+          cat SHA256SUMS
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.release_tag || github.ref_name }}
+          files: release/*
+          fail_on_unmatched_files: true
+          generate_release_notes: ${{ github.event_name == 'push' }}
